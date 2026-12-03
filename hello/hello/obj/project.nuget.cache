@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "VjeCyNNdeKM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\howar\\OneDrive\\Documents\\GitHub\\Projet-Analyse\\hello\\hello\\hello.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\howar\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\howar\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\howar\\.nuget\\packages\\microsoft.netcore.app.host.win-arm64\\8.0.34\\microsoft.netcore.app.host.win-arm64.8.0.34.nupkg.sha512",
+    "C:\\Users\\howar\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
